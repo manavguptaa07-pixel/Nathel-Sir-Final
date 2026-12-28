@@ -42,20 +42,16 @@ function limitPhone(input){
 }
 
 var LOCATIONS=[
+ "Aditya World City, NH 24 Ghaziabad — 201002",
+ "Dadri — 203207",
  "Greater Noida — 201310",
  "Greater Noida West — 201318",
  "Noida — 201301",
  "Noida — 201310",
  "Noida Expressway — 201303",
- "Indirapuram, Ghaziabad — 201014",
- "Vasundhara, Ghaziabad — 201012",
- "Vaishali, Ghaziabad — 201019",
- "Siddharth Vihar, Ghaziabad — 201009",
- "Aditya World City, NH 24 Ghaziabad — 201002",
- "Wave City, NH 24 Ghaziabad — 201010",
  "Sikandrabad — 203205",
- "Dadri — 203207",
- "Surajpur — 201306"
+ "Surajpur — 201306",
+ "Wave City, NH 24 Ghaziabad — 201010"
 ];
 
 function fillLocations(select){
@@ -74,7 +70,7 @@ fillLocations(document.getElementById("property-enquiry-location"));
 
 var DATA={
  "Residential Houses / Apartments":{
-  "Buy / Sale":{"Renowned Properties":"From ₹35 Lakh onwards"},
+  "Buy / Sale":{"Renowned Properties":"From ₹85 Lakh onwards"},
   "Renting":{"Renowned Properties":"From ₹15,000 per month onwards"}
  },
  "New Projects":{
@@ -84,7 +80,7 @@ var DATA={
    "Near Possession":"From ₹1.25 Cr onwards",
    "Ready To Move":"From ₹1.25 Cr onwards"
   },
-  "Low Rise Builder Floors":{
+  "Builder Floor":{
    "Pre-Launch":"From ₹2 Cr onwards",
    "Under Construction":"From ₹2 Cr onwards",
    "Near Possession":"From ₹2 Cr onwards",
