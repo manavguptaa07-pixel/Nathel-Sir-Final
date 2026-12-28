@@ -20,8 +20,8 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rg
 .logo-realtors{color:#fff}
 .logo small{display:block;font:700 .62rem "Source Sans 3";letter-spacing:.2em;color:var(--g2);margin-top:3px;text-align:center}
 nav{margin-left:auto;display:flex;gap:2px;align-items:center}
-nav a{text-decoration:none;padding:9px 13px;border-radius:8px;font-weight:600;font-size:.95rem;color:#C9D5E1}
-nav a:hover{color:#fff}nav a.on{color:#E8CB86}
+nav a{text-decoration:none;padding:9px 13px;border-radius:8px;font-weight:600;font-size:.95rem;color:#E8CB86}
+nav a:hover{color:#F4D86A}nav a.on{color:#F4D86A}
 nav a.cl{margin-left:8px;background:linear-gradient(135deg,#E8CB86,#B8892D);color:#071626;padding:9px 18px}
 .mb{display:none;margin-left:auto;background:none;border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:8px;width:42px;height:42px;font-size:1.3rem;cursor:pointer}
 @media(max-width:900px){.mb{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:#071626;padding:10px 16px 18px;border-bottom:1px solid rgba(232,203,134,.2)}nav.open{display:flex}nav a.cl{margin:8px 0 0;text-align:center}}
@@ -111,8 +111,8 @@ footer .cp{border-top:1px solid rgba(255,255,255,.1);padding:18px 22px;text-alig
 .why{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:26px;overflow:hidden;box-shadow:var(--sh);border:1px solid var(--ln)}
 @media(max-width:860px){.why{grid-template-columns:1fr}}
 .why .l{padding:52px 40px;color:#F4F6F9;background:radial-gradient(400px 260px at 100% 0,rgba(201,162,75,.35),transparent 65%),linear-gradient(160deg,#0E2A45,#071626)}
-.why .l q{display:block;font:700 clamp(1.5rem,3vw,2.1rem)/1.25 Sora;quotes:none}
-.why .l p{color:#C9D5E1;margin:18px 0 26px}
+.why .l q{display:block;font:800 clamp(1.55rem,3.2vw,2.25rem)/1.18 Sora;letter-spacing:.025em;text-transform:uppercase;quotes:none}
+.why .l p{color:#E3EAF0;margin:18px 0 26px;font-size:1.05rem;line-height:1.65}
 .why .r{padding:44px 40px;background:var(--sf);display:grid;gap:22px;align-content:center}
 .ck{display:flex;gap:16px}.ck .i{font-size:1.5rem;color:var(--gold);margin-top:2px}.ck b{display:block;font:700 1.05rem Sora;margin-bottom:2px}.ck span{color:var(--mut)}
 .hs{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:40px;counter-reset:q}
@@ -248,7 +248,9 @@ footer .in{max-width:1240px;padding:52px 26px 30px}
 :root{--bg:#f4f8fb;--sf:#fff;--ink:#102f47;--mut:#61788a;--ln:#dbe5ec;--gold:#17b982;--navy:#082f4b;--deep:#06263e;--on:#f4f8fb;--g2:#9be9cc;--sh:0 16px 42px rgba(8,47,75,.09);color-scheme:light}
 header{background:rgba(6,38,62,.94);border-bottom-color:rgba(255,255,255,.16)}
 body::before{background:var(--deep)}
-nav a.on{color:#21ce94}
+nav a{color:#f0dda4}
+nav a:hover{color:#fff3c4;background:rgba(232,210,167,.10)}
+nav a.on{color:#ffe69a}
 nav a.cl{background:#17b982;color:#fff}
 nav a.cl:hover{background:#0fa873}
 .logo-nathel{color:#7ed9c1}
@@ -262,14 +264,15 @@ nav a.cl:hover{background:#0fa873}
 .btn{background:#17b982;color:#fff;box-shadow:0 9px 24px rgba(23,185,130,.26)}
 .btn:hover{background:#10a875;box-shadow:0 13px 28px rgba(23,185,130,.32)}
 .btn.o{background:rgba(4,43,72,.22);color:#fff;border-color:rgba(255,255,255,.65)}
-.glass{background:#fff;color:#102f47;border:1px solid rgba(255,255,255,.75);border-radius:20px;padding:22px;box-shadow:0 24px 70px rgba(2,27,46,.24);backdrop-filter:blur(12px)}
+.hero .glass{background:#fff3c4!important;color:#102f47!important;border:1px solid #ead489!important;border-radius:20px;padding:22px;box-shadow:0 24px 70px rgba(2,27,46,.24);backdrop-filter:blur(12px)}
 .glass h3{color:#0a3655;font-size:1.35rem}
 .glass p{color:#618174;margin-bottom:12px}
 .glass label{color:#299b75;margin-bottom:8px;gap:4px}
-.glass select,.glass input{min-height:40px;padding:8px 13px;border:1px solid #cbd4d8;border-radius:10px;background:#fff;color:#172a38}
+.glass select,.glass input{min-height:40px;padding:8px 13px;border:1px solid #d7d3bb;border-radius:10px;background:#fffdf1;color:#172a38}
 .glass input[readonly]{color:#102f47}
-.glass .btn{background:#0a3b5c;color:#fff;box-shadow:0 8px 20px rgba(10,59,92,.2)}
-.glass .btn:hover{background:#075078}
+.glass .btn{background:linear-gradient(135deg,#eccd74,#d4a947);color:#fff;text-shadow:0 1px 2px rgba(82,58,12,.38);box-shadow:0 8px 20px rgba(184,137,45,.22)}
+.glass #hb{color:#0d6b4b;text-shadow:none}
+.glass .btn:hover{background:linear-gradient(135deg,#f1d98a,#deb759);color:#fff;text-shadow:0 1px 2px rgba(82,58,12,.38);box-shadow:0 10px 24px rgba(184,137,45,.30)}
 .glass .phone-error{color:#b42318}
 .hl{color:#e2edf2}
 .hl .i,.ctc .i{color:#20c98e}
