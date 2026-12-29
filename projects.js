@@ -1,22 +1,21 @@
 /* Nathel Realtors - Projects page (filters + listing). Load AFTER script.js */
 (function(){
 /* ====== EDIT YOUR PROJECTS HERE ======
-   type    -> must match a property type in the site (Residential Houses / Apartments, New Projects, Office Spaces,
-              Commercial / Studio (Pre-Leased) / Lock-in, Industrial Building, PEB and Factories, Raw Land)
+   type    -> Residential | Commercial | Industrial | Land/Plot
    status  -> Ready To Move | Under Construction | New Launch | Completed | Upcoming
    location-> must match an item of LOCATIONS in script.js
    lakh    -> starting price in Lakh (used for min/max budget filter). 1 Cr = 100
    price   -> text shown on the card
    NOTE: these are SAMPLE entries. Replace with your real projects and photos. */
 var PROJECTS=[
-{name:"Sample Project 1",type:"New Projects",status:"Under Construction",location:"Greater Noida West — 201318",lakh:125,price:"₹1.25 Cr onwards",desc:"High rise apartments in a gated society with park, clubhouse and covered parking.",img:"https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"},
-{name:"Sample Project 2",type:"New Projects",status:"New Launch",location:"Noida Expressway — 201303",lakh:200,price:"₹2 Cr onwards",desc:"Builder floors with modern design, Vastu planning and wide roads.",img:"https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"},
-{name:"Sample Project 3",type:"Residential Houses / Apartments",status:"Ready To Move",location:"Greater Noida West — 201318",lakh:85,price:"₹85 Lakh onwards",desc:"Ready to move 2 BHK flats in a renowned society. Registry and loan support available.",img:"https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80"},
-{name:"Sample Project 4",type:"Commercial / Studio (Pre-Leased) / Lock-in",status:"Completed",location:"Greater Noida West — 201318",lakh:60,price:"₹60 Lakh onwards",desc:"Pre-leased commercial space with assured rental income and lock-in period.",img:"https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80"},
-{name:"Sample Project 5",type:"Office Spaces",status:"Upcoming",location:"Noida — 201301",lakh:25,price:"₹25 Lakh onwards",desc:"Office spaces for start-ups and growing teams in a prime business location.",img:"https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80"},
-{name:"Sample Project 6",type:"Raw Land",status:"Ready To Move",location:"Surajpur — 201306",lakh:50,price:"₹35,000 per sq yard onwards",desc:"Authority approved plots with clear papers. Sizes available on request.",img:"https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80"},
-{name:"Sample Project 7",type:"Industrial Building, PEB and Factories",status:"Ready To Move",location:"Dadri — 203207",lakh:100,price:"₹25,000 per sq yard",desc:"PEB building and factory space with good road access and power connection.",img:"https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80"},
-{name:"Sample Project 8",type:"New Projects",status:"Upcoming",location:"Wave City, NH 24 Ghaziabad — 201010",lakh:60,price:"₹60 Lakh onwards",desc:"Commercial complex with shops and offices, pre-launch offers available.",img:"https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"}
+{name:"Sample Project 1",type:"Residential",status:"Under Construction",location:"Greater Noida West — 201318",lakh:125,price:"₹1.25 Cr onwards",desc:"High rise apartments in a gated society with park, clubhouse and covered parking.",img:"https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"},
+{name:"Sample Project 2",type:"Residential",status:"New Launch",location:"Noida Expressway — 201303",lakh:200,price:"₹2 Cr onwards",desc:"Villas and builder floors with modern design, Vastu planning and wide roads.",img:"https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"},
+{name:"Sample Project 3",type:"Residential",status:"Ready To Move",location:"Greater Noida West — 201318",lakh:85,price:"₹85 Lakh onwards",desc:"Ready to move 2 BHK flats in a renowned society. Registry and loan support available.",img:"https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80"},
+{name:"Sample Project 4",type:"Commercial",status:"Completed",location:"Greater Noida West — 201318",lakh:60,price:"₹60 Lakh onwards",desc:"Pre-leased commercial space with assured rental income and lock-in period.",img:"https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80"},
+{name:"Sample Project 5",type:"Commercial",status:"Upcoming",location:"Noida — 201301",lakh:25,price:"₹25 Lakh onwards",desc:"Office spaces for start-ups and growing teams in a prime business location.",img:"https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80"},
+{name:"Sample Project 6",type:"Land/Plot",status:"Ready To Move",location:"Surajpur — 201306",lakh:50,price:"₹35,000 per sq yard onwards",desc:"Authority approved plots with clear papers. Sizes available on request.",img:"https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80"},
+{name:"Sample Project 7",type:"Industrial",status:"Ready To Move",location:"Dadri — 203207",lakh:100,price:"₹25,000 per sq yard",desc:"PEB building and factory space with good road access and power connection.",img:"https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80"},
+{name:"Sample Project 8",type:"Commercial",status:"Upcoming",location:"Wave City, NH 24 Ghaziabad — 201010",lakh:60,price:"₹60 Lakh onwards",desc:"Commercial complex with shops and offices, pre-launch offers available.",img:"https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"}
 ];
 var STATUSES=["Ready To Move","Under Construction","New Launch","Completed","Upcoming"];
 var BUDGETS=[10,25,50,75,100,150,200,300,500,1000];
