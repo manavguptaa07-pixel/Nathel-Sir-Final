@@ -69,59 +69,32 @@ fillLocations(document.getElementById("property-enquiry-location"));
 /* PROPERTY DATA */
 
 var DATA={
- "Residential Houses / Apartments":{
-  "Buy / Sale":{"Renowned Properties":"From ₹85 Lakh onwards"},
-  "Renting":{"Renowned Properties":"From ₹15,000 per month onwards"}
- },
- "New Projects":{
-  "High Rise Apartments":{
-   "Pre-Launch":"From ₹1.25 Cr onwards",
-   "Under Construction":"From ₹1.25 Cr onwards",
-   "Near Possession":"From ₹1.25 Cr onwards",
-   "Ready To Move":"From ₹1.25 Cr onwards"
-  },
-  "Builder Floor":{
-   "Pre-Launch":"From ₹2 Cr onwards",
-   "Under Construction":"From ₹2 Cr onwards",
-   "Near Possession":"From ₹2 Cr onwards",
-   "Ready To Move":"From ₹2 Cr onwards"
-  },
-  "Commercial Complex":{
-   "Pre-Launch":"From ₹60 Lakh onwards",
-   "Under Construction":"From ₹60 Lakh onwards",
-   "Near Possession":"From ₹60 Lakh onwards",
-   "Ready To Move":"From ₹60 Lakh onwards"
+ "Residential":{
+  "New Project":{
+   "High Rise Apartments":"From ₹1.25 Cr onwards",
+   "Builder Floor / Villa":"From ₹2 Cr onwards"
   }
  },
- "Office Spaces":{
-  "Buy / Sale":{"":"From ₹25 Lakh onwards"},
-  "Renting":{"":"From ₹20,000 per month onwards"}
- },
- "Commercial / Studio (Pre-Leased) / Lock-in":{
-  "Buy / Sale":{
-   "New Properties":"From ₹60 Lakh onwards",
-   "Renowned Properties":"From ₹60 Lakh onwards"
-  },
-  "Renting":{
-   "New Properties":"From ₹25,000 per month onwards",
-   "Renowned Properties":"From ₹25,000 per month onwards"
+ "Commercial":{
+  "New Project":{
+   "Studio":"From ₹60 Lakh onwards",
+   "Office Space":"From ₹25 Lakh onwards",
+   "Retail Space":"From ₹60 Lakh onwards"
   }
  },
- "Industrial Building, PEB and Factories":{
-  "Buy / Sale":{"":"From ₹25,000 per sq yard"},
-  "Renting":{"":"From ₹150 per sq yard onwards"}
+ "Industrial":{
+  "New Project":{
+   "Building":"From ₹25,000 per sq yard",
+   "Factory":"From ₹25,000 per sq yard",
+   "PEB Sheds":"From ₹25,000 per sq yard"
+  }
  },
- "Raw Land":{
-  "Plots (Buy / Sale)":{
-   "Authority":"From ₹50,000 per sq yard onwards",
-   "6% Under Authority":"From ₹35,000 per sq yard onwards"
-  },
-  "Industrial Land":{
-   "Government Approved":"From ₹1 Lakh per sq yard",
-   "Freehold":"From ₹90,000 per sq yard onwards"
-  },
-  "Farmhouse Land":{
-   "Freehold":"From ₹60,000 per sq yard onwards"
+ "Land/Plot":{
+  "New Project":{
+   "Residential":"From ₹35,000 per sq yard onwards",
+   "Commercial":"Contact for pricing",
+   "Farmhouse":"From ₹60,000 per sq yard onwards",
+   "Industrial":"From ₹90,000 per sq yard onwards"
   }
  }
 };
