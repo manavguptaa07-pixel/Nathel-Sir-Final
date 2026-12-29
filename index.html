@@ -115,7 +115,7 @@
 <div class="hero">
 <div class="wrap">
 <div>
-<h1>We are your <em>property advisor</em> and provider.</h1>
+<h1>We are your <em>Engineering-Based</em> Property Advisors.</h1>
 <p class="s">Give us a chance to explain, take the time you need, and keep your trust. You will get solutions that fit your life and your budget.</p>
 <div class="btns">
 <a class="btn" href="#contact">Book a free consultation</a>
@@ -133,12 +133,10 @@
 <p>Tell us what you need. We reply on WhatsApp.</p>
 <label>Property type
 <select id="ht">
-<option>Residential Houses / Apartments</option>
-<option>New Projects</option>
-<option>Office Spaces</option>
-<option>Commercial / Studio (Pre-Leased) / Lock-in</option>
-<option>Industrial Building, PEB and Factories</option>
-<option>Raw Land</option>
+<option>Residential</option>
+<option>Commercial</option>
+<option>Industrial</option>
+<option>Land/Plot</option>
 </select>
 </label>
 <label>Category<select id="hc"></select></label>
@@ -192,37 +190,27 @@
 
 <div class="wrap">
 <h2>What are you looking for?</h2>
-<p class="lead">From a first home to a factory or a plot of land, we help you find the right property.</p>
+<p class="lead">Explore residential, commercial, industrial and land projects tailored to your needs.</p>
 <div class="tiles">
 
 <a class="tile" href="#properties?type=res">
 <img class="tile-image" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Modern home interior" loading="lazy">
-<div class="tile-content"><div class="tile-heading"><h3>Houses and apartments</h3><svg class="i"><use href="#bld"/></svg></div><p>Buy or rent. Homes from ₹85 Lakh, rentals from ₹15,000 per month.</p><b>View details</b></div>
-</a>
-
-<a class="tile" href="#properties?type=new">
-<img class="tile-image" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Contemporary residential project" loading="lazy">
-<div class="tile-content"><div class="tile-heading"><h3>New projects</h3><svg class="i"><use href="#villa"/></svg></div><p>High rise, builder floors and commercial complexes.</p><b>View details</b></div>
-</a>
-
-<a class="tile" href="#properties?type=land">
-<img class="tile-image" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Open land at sunset" loading="lazy">
-<div class="tile-content"><div class="tile-heading"><h3>Raw land</h3><svg class="i"><use href="#plot"/></svg></div><p>Plots, industrial and farmhouse land.</p><b>View details</b></div>
-</a>
-
-<a class="tile" href="#properties?type=off">
-<img class="tile-image" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Modern office interior" loading="lazy">
-<div class="tile-content"><div class="tile-heading"><h3>Office spaces</h3><svg class="i"><use href="#case"/></svg></div><p>Office spaces for growing teams, to buy or rent.</p><b>View details</b></div>
+<div class="tile-content"><div class="tile-heading"><h3>Residential</h3><svg class="i"><use href="#bld"/></svg></div><p>High-rise apartments and villa or builder-floor projects.</p><b>View details</b></div>
 </a>
 
 <a class="tile" href="#properties?type=com">
 <img class="tile-image" src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Commercial workspace" loading="lazy">
-<div class="tile-content"><div class="tile-heading"><h3>Commercial and studios</h3><svg class="i"><use href="#shop"/></svg></div><p>Pre-leased spaces, lock-in options and commercial properties.</p><b>View details</b></div>
+<div class="tile-content"><div class="tile-heading"><h3>Commercial</h3><svg class="i"><use href="#shop"/></svg></div><p>Explore studio, office-space and retail projects.</p><b>View details</b></div>
 </a>
 
 <a class="tile" href="#properties?type=ind">
 <img class="tile-image" src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Industrial warehouse interior" loading="lazy">
-<div class="tile-content"><div class="tile-heading"><h3>Industrial buildings</h3><svg class="i"><use href="#bank"/></svg></div><p>PEB buildings, factories and industrial spaces.</p><b>View details</b></div>
+<div class="tile-content"><div class="tile-heading"><h3>Industrial</h3><svg class="i"><use href="#bank"/></svg></div><p>Find industrial buildings, factories and PEB sheds.</p><b>View details</b></div>
+</a>
+
+<a class="tile" href="#properties?type=land">
+<img class="tile-image" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Open land at sunset" loading="lazy">
+<div class="tile-content"><div class="tile-heading"><h3>Land/Plot</h3><svg class="i"><use href="#plot"/></svg></div><p>Choose residential, commercial, farmhouse or industrial plots.</p><b>View details</b></div>
 </a>
 
 </div>
@@ -331,58 +319,36 @@
 
 <div class="pf" role="group" aria-label="Filter by property type">
 <button type="button" data-k="all" aria-pressed="true">All</button>
-<button type="button" data-k="res" aria-pressed="false">Houses / Apartments</button>
-<button type="button" data-k="new" aria-pressed="false">New Projects</button>
-<button type="button" data-k="off" aria-pressed="false">Offices</button>
-<button type="button" data-k="com" aria-pressed="false">Commercial / Studio</button>
+<button type="button" data-k="res" aria-pressed="false">Residential</button>
+<button type="button" data-k="com" aria-pressed="false">Commercial</button>
 <button type="button" data-k="ind" aria-pressed="false">Industrial</button>
-<button type="button" data-k="land" aria-pressed="false">Raw Land</button>
+<button type="button" data-k="land" aria-pressed="false">Land/Plot</button>
 </div>
 
 <div class="pt">
 
 <div class="pc" data-k="res">
-<div class="pch"><div class="ic"><svg class="i"><use href="#hm"/></svg></div><div class="t"><h3>Residential Houses / Apartments</h3><p>Homes in renowned societies, to buy or to rent.</p></div><button class="btn enq" type="button" data-q="Residential Houses / Apartments">Enquire</button></div>
+<div class="pch"><div class="ic"><svg class="i"><use href="#hm"/></svg></div><div class="t"><h3>Residential</h3><p>New residential projects across popular property types.</p></div><button class="btn enq" type="button" data-q="Residential">Enquire</button></div>
 <div class="opts">
-<div class="opt"><div class="oh"><b>Buy / Sale</b><span class="tag buy">Buy</span></div><div><div class="lb">Specification</div><div class="sp2"><span>Renowned Properties</span></div></div><div class="price"><small>Starting from</small><b>₹85 Lakh</b><span>onwards</span></div></div>
-<div class="opt"><div class="oh"><b>Renting</b><span class="tag rent">Rent</span></div><div><div class="lb">Specification</div><div class="sp2"><span>Renowned Properties</span></div></div><div class="price"><small>Starting from</small><b>₹15,000</b><span>per month onwards</span></div></div>
-</div></div>
-
-<div class="pc" data-k="new">
-<div class="pch"><div class="ic"><svg class="i"><use href="#bld"/></svg></div><div class="t"><h3>New Projects</h3><p>Pick a project type. Every stage is available in each.</p></div><button class="btn enq" type="button" data-q="New Projects">Enquire</button></div>
-<div class="opts">
-<div class="opt"><div class="oh"><b>High Rise Apartments</b></div><div><div class="lb">Stage</div><div class="sp2"><span>Pre-Launch</span><span>Under Construction</span><span>Near Possession</span><span>Ready To Move</span></div></div><div class="price"><small>Starting from</small><b>₹1.25 Cr</b><span>onwards</span></div></div>
-<div class="opt"><div class="oh"><b>Builder Floor</b></div><div><div class="lb">Stage</div><div class="sp2"><span>Pre-Launch</span><span>Under Construction</span><span>Near Possession</span><span>Ready To Move</span></div></div><div class="price"><small>Starting from</small><b>₹2 Cr</b><span>onwards</span></div></div>
-<div class="opt"><div class="oh"><b>Commercial Complex</b></div><div><div class="lb">Stage</div><div class="sp2"><span>Pre-Launch</span><span>Under Construction</span><span>Near Possession</span><span>Ready To Move</span></div></div><div class="price"><small>Starting from</small><b>₹60 Lakh</b><span>onwards</span></div></div>
-</div></div>
-
-<div class="pc" data-k="off">
-<div class="pch"><div class="ic"><svg class="i"><use href="#case"/></svg></div><div class="t"><h3>Office Spaces</h3><p>Office space for start-ups and growing teams.</p></div><button class="btn enq" type="button" data-q="Office Spaces">Enquire</button></div>
-<div class="opts">
-<div class="opt"><div class="oh"><b>Buy / Sale</b><span class="tag buy">Buy</span></div><div class="price"><small>Starting from</small><b>₹25 Lakh</b><span>onwards</span></div></div>
-<div class="opt"><div class="oh"><b>Renting</b><span class="tag rent">Rent</span></div><div class="price"><small>Starting from</small><b>₹20,000</b><span>per month onwards</span></div></div>
+<div class="opt"><div class="oh"><b>New Project</b><span class="tag buy">Category</span></div><div><div class="lb">Specifications</div><div class="sp2"><span>High Rise Apartments</span><span>Builder Floor / Villa</span></div></div><div class="rw"><div><span class="nm">High Rise Apartments</span><span class="pv"><b>₹1.25 Cr</b><small>onwards</small></span></div><div><span class="nm">Builder Floor / Villa</span><span class="pv"><b>₹2 Cr</b><small>onwards</small></span></div></div></div>
 </div></div>
 
 <div class="pc" data-k="com">
-<div class="pch"><div class="ic"><svg class="i"><use href="#shop"/></svg></div><div class="t"><h3>Commercial / Studio (Pre-Leased) / Lock-in</h3><p>Income-ready commercial spaces, new and renowned.</p></div><button class="btn enq" type="button" data-q="Commercial / Studio (Pre-Leased) / Lock-in">Enquire</button></div>
+<div class="pch"><div class="ic"><svg class="i"><use href="#shop"/></svg></div><div class="t"><h3>Commercial</h3><p>New commercial projects for business and investment.</p></div><button class="btn enq" type="button" data-q="Commercial">Enquire</button></div>
 <div class="opts">
-<div class="opt"><div class="oh"><b>Buy / Sale</b><span class="tag buy">Buy</span></div><div><div class="lb">Specification</div><div class="sp2"><span>New Properties</span><span>Renowned Properties</span></div></div><div class="price"><small>Starting from</small><b>₹60 Lakh</b><span>onwards (both specifications)</span></div></div>
-<div class="opt"><div class="oh"><b>Renting</b><span class="tag rent">Rent</span></div><div><div class="lb">Specification</div><div class="sp2"><span>New Properties</span><span>Renowned Properties</span></div></div><div class="price"><small>Starting from</small><b>₹25,000</b><span>per month onwards (both specifications)</span></div></div>
+<div class="opt"><div class="oh"><b>New Project</b><span class="tag buy">Category</span></div><div><div class="lb">Specifications</div><div class="sp2"><span>Studio</span><span>Office Space</span><span>Retail Space</span></div></div><div class="rw"><div><span class="nm">Studio</span><span class="pv"><b>₹60 Lakh</b><small>onwards</small></span></div><div><span class="nm">Office Space</span><span class="pv"><b>₹25 Lakh</b><small>onwards</small></span></div><div><span class="nm">Retail Space</span><span class="pv"><b>₹60 Lakh</b><small>onwards</small></span></div></div></div>
 </div></div>
 
 <div class="pc" data-k="ind">
-<div class="pch"><div class="ic"><svg class="i"><use href="#bank"/></svg></div><div class="t"><h3>Industrial Building, PEB and Factories</h3><p>Priced per square yard.</p></div><button class="btn enq" type="button" data-q="Industrial Building, PEB and Factories">Enquire</button></div>
+<div class="pch"><div class="ic"><svg class="i"><use href="#bank"/></svg></div><div class="t"><h3>Industrial</h3><p>New industrial projects for operations and investment.</p></div><button class="btn enq" type="button" data-q="Industrial">Enquire</button></div>
 <div class="opts">
-<div class="opt"><div class="oh"><b>Buy / Sale</b><span class="tag buy">Buy</span></div><div class="price"><small>Price</small><b>₹25,000</b><span>per sq yard</span></div></div>
-<div class="opt"><div class="oh"><b>Renting</b><span class="tag rent">Rent</span></div><div class="price"><small>Starting from</small><b>₹150</b><span>per sq yard onwards</span></div></div>
+<div class="opt"><div class="oh"><b>New Project</b><span class="tag buy">Category</span></div><div><div class="lb">Specifications</div><div class="sp2"><span>Building</span><span>Factory</span><span>PEB Sheds</span></div></div><div class="rw"><div><span class="nm">Building</span><span class="pv"><b>₹25,000</b><small>per sq yard</small></span></div><div><span class="nm">Factory</span><span class="pv"><b>₹25,000</b><small>per sq yard</small></span></div><div><span class="nm">PEB Sheds</span><span class="pv"><b>₹25,000</b><small>per sq yard</small></span></div></div></div>
 </div></div>
 
 <div class="pc" data-k="land">
-<div class="pch"><div class="ic"><svg class="i"><use href="#plot"/></svg></div><div class="t"><h3>Raw Land</h3><p>Plots, industrial land and farmhouse land. All prices per square yard.</p></div><button class="btn enq" type="button" data-q="Raw Land">Enquire</button></div>
+<div class="pch"><div class="ic"><svg class="i"><use href="#plot"/></svg></div><div class="t"><h3>Land/Plot</h3><p>New plots for residential, commercial, farmhouse and industrial use.</p></div><button class="btn enq" type="button" data-q="Land/Plot">Enquire</button></div>
 <div class="opts">
-<div class="opt"><div class="oh"><b>Plots</b><span class="tag buy">Buy / Sale</span></div><div class="rw"><div><span class="nm">Authority</span><span class="pv"><b>₹50,000</b><small>per sq yard onwards</small></span></div><div><span class="nm">6% Under Authority</span><span class="pv"><b>₹35,000</b><small>per sq yard onwards</small></span></div></div></div>
-<div class="opt"><div class="oh"><b>Industrial Land</b></div><div class="rw"><div><span class="nm">Government Approved</span><span class="pv"><b>₹1 Lakh</b><small>per sq yard</small></span></div><div><span class="nm">Freehold</span><span class="pv"><b>₹90,000</b><small>per sq yard onwards</small></span></div></div></div>
-<div class="opt"><div class="oh"><b>Farmhouse Land</b></div><div class="rw"><div><span class="nm">Freehold</span><span class="pv"><b>₹60,000</b><small>per sq yard onwards</small></span></div></div></div>
+<div class="opt"><div class="oh"><b>New Project</b><span class="tag buy">Category</span></div><div><div class="lb">Specifications</div><div class="sp2"><span>Residential</span><span>Commercial</span><span>Farmhouse</span><span>Industrial</span></div></div><div class="rw"><div><span class="nm">Residential</span><span class="pv"><b>₹35,000</b><small>per sq yard onwards</small></span></div><div><span class="nm">Commercial</span><span class="pv"><b>Contact for pricing</b></span></div><div><span class="nm">Farmhouse</span><span class="pv"><b>₹60,000</b><small>per sq yard onwards</small></span></div><div><span class="nm">Industrial</span><span class="pv"><b>₹90,000</b><small>per sq yard onwards</small></span></div></div></div>
 </div></div>
 
 </div></div>
@@ -448,7 +414,7 @@
 <label>Phone number<input id="p" name="phone" type="tel" autocomplete="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" aria-describedby="p-error" required></label>
 <small id="p-error" class="phone-error" aria-live="polite"></small>
 <label>I am looking for<select id="t" name="property_type" required>
-<option>Residential Houses / Apartments</option><option>New Projects</option><option>Office Spaces</option><option>Commercial / Studio (Pre-Leased) / Lock-in</option><option>Industrial Building, PEB and Factories</option><option>Raw Land</option>
+<option>Residential</option><option>Commercial</option><option>Industrial</option><option>Land/Plot</option>
 </select></label>
 <label>Category<select id="c" name="category" required></select></label>
 <label id="sw">Specification<select id="sp" name="specification"></select></label>
